@@ -1,11 +1,11 @@
 <div align="center">
 
-# 1Kahos · `bwuits`
+# `bwuits`
 
 **Software Developer · Builder · Curious Mind**
 
 [![GitHub](https://img.shields.io/badge/GitHub-bwuits-181717?style=for-the-badge&logo=github)](https://github.com/bwuits)
-[![Website](https://img.shields.io/badge/Portfolio-Live_Site-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://bwuits.github.io/1Kahos/)
+[![Website](https://img.shields.io/badge/Portfolio-Live_Site-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://bwuits.github.io/bwuits/)
 
 </div>
 
