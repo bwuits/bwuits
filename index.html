@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1Kahos — bwuits</title>
+  <meta name="description" content="bwuits için minimalist GitHub profil ve portfolyo sayfası." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a href="#" class="brand">1Kahos<span>.</span></a>
+      <nav class="nav">
+        <a href="#projeler">Projeler</a>
+        <a href="#yetenekler">Teknolojiler</a>
+        <a href="https://github.com/bwuits" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button id="theme-toggle" class="theme-btn" aria-label="Temayı değiştir">☀️</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Merhaba, ben</p>
+        <h1 class="title">bwuits<span class="accent">.</span></h1>
+        <p class="subtitle">
+          Modern web teknolojileri, otomasyon ve sade ama güçlü yazılım araçları geliştiren bir geliştiriciyim.
+        </p>
+        <div class="hero-actions">
+          <a href="https://github.com/bwuits" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            GitHub Profilim
+          </a>
+          <a href="#projeler" class="btn btn-secondary">Projeleri Gör</a>
+        </div>
+      </section>
+
+      <section id="yetenekler" class="section">
+        <h2 class="section-title">Teknolojiler</h2>
+        <div class="chips">
+          <span class="chip">TypeScript</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Python</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">React</span>
+          <span class="chip">HTML5</span>
+          <span class="chip">CSS3</span>
+          <span class="chip">Git</span>
+          <span class="chip">Linux</span>
+        </div>
+      </section>
+
+      <section id="projeler" class="section">
+        <div class="section-header">
+          <h2 class="section-title">GitHub Repolarım</h2>
+          <span id="repo-count" class="muted">Yükleniyor...</span>
+        </div>
+        <div id="repo-grid" class="repo-grid">
+          <div class="skeleton"></div>
+          <div class="skeleton"></div>
+          <div class="skeleton"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> <strong>bwuits</strong> · 1Kahos</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
