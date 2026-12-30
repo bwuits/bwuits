@@ -11,11 +11,11 @@
 
 ---
 
-### Hakkımda
+### About Me
 
-Merhaba! Ben **bwuits**. Modern web teknolojileri, otomasyon ve yaratıcı yazılım araçları geliştirmeyi seviyorum. Bu repo, GitHub profil yapılandırmamı ve açık kaynak portfolyo sayfamı barındırır.
+Hi! I'm **bwuits**. I enjoy building modern web technologies, automation tools, and creative software. This repository hosts my GitHub profile configuration and open-source portfolio site.
 
-### Teknoloji Yığını
+### Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -29,33 +29,33 @@ Merhaba! Ben **bwuits**. Modern web teknolojileri, otomasyon ve yaratıcı yazı
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-### GitHub İstatistikleri
+### GitHub Stats
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=bwuits&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="bwuits GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bwuits&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
 </div>
 
-### Portfolyo Sayfası
+### Portfolio Site
 
-Bu repo aynı zamanda GitHub Pages ile otomatik yayınlanan minimalist bir portfolyo sitesi içerir:
-- `index.html` — Modern, mobil uyumlu ve hızlı portfolyo arayüzü
-- `style.css` — Karanlık/aydınlık tema destekli şık tasarım
-- `script.js` — GitHub API üzerinden repoları otomatik çeken ve tema geçişini yöneten istemci scripti
-- `.github/workflows/pages.yml` — `main` dalına her push'ta otomatik yayınlama
+This repository also includes a minimalist portfolio site automatically deployed with GitHub Pages:
+- `index.html` — Modern, responsive, and fast portfolio interface
+- `style.css` — Clean design with dark/light theme support
+- `script.js` — Client-side script that fetches repositories from the GitHub API and manages theme switching
+- `.github/workflows/pages.yml` — Automated deployment on every push to `main`
 
-### Yerelde Önizleme
+### Local Preview
 
-Herhangi bir kurulum gerektirmez. `index.html` dosyasını tarayıcıda açabilir veya basit bir yerel sunucu başlatabilirsiniz:
+No setup required. Open `index.html` in your browser or start a simple local server:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Ardından tarayıcınızda `http://localhost:8000` adresini ziyaret edin.
+Then visit `http://localhost:8000` in your browser.
 
 ---
 
 <div align="center">
-  <sub>Hazırlayan: <a href="https://github.com/bwuits">bwuits</a> · 1Kahos</sub>
+  <sub>Built by <a href="https://github.com/bwuits">bwuits</a></sub>
 </div>

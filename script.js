@@ -31,12 +31,12 @@ async function loadRepos() {
 
     repoGrid.innerHTML = "";
     if (!Array.isArray(repos) || repos.length === 0) {
-      repoCount.textContent = "0 repo";
-      repoGrid.innerHTML = `<p class="muted">Henüz herkese açık repo bulunamadı.</p>`;
+      repoCount.textContent = "0 repos";
+      repoGrid.innerHTML = `<p class="muted">No public repositories found yet.</p>`;
       return;
     }
 
-    repoCount.textContent = `${repos.length} repo`;
+    repoCount.textContent = `${repos.length} ${repos.length === 1 ? "repo" : "repos"}`;
 
     repos.forEach((repo) => {
       const card = document.createElement("a");
@@ -45,7 +45,7 @@ async function loadRepos() {
       card.target = "_blank";
       card.rel = "noopener noreferrer";
 
-      const desc = repo.description || "Açıklama eklenmemiş.";
+      const desc = repo.description || "No description provided.";
       const lang = repo.language || "—";
       const stars = repo.stargazers_count ?? 0;
 
@@ -63,8 +63,8 @@ async function loadRepos() {
       repoGrid.appendChild(card);
     });
   } catch (err) {
-    repoCount.textContent = "Yüklenemedi";
-    repoGrid.innerHTML = `<p class="muted">GitHub repoları şu an alınamıyor (${err.message}).</p>`;
+    repoCount.textContent = "Unavailable";
+    repoGrid.innerHTML = `<p class="muted">Unable to load GitHub repositories right now (${err.message}).</p>`;
   }
 }
 
