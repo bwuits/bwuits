@@ -34,8 +34,11 @@ Hi! I'm **bwuits**. I enjoy building modern web technologies, automation tools, 
 ### GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bwuits&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="bwuits GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bwuits&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=bwuits&theme=tokyonight&hide_border=true&background=0d1117" alt="bwuits GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bwuits&theme=tokyo-night&hide_border=true&bg_color=0d1117" alt="bwuits Activity Graph" />
 </div>
 
 ### Portfolio Site
